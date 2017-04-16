@@ -47,3 +47,32 @@ When you need to make a decision in your program, you need a boolean (true or fa
                       */
 
 ```
+
+
+### how to run the java script?
+1. by using the simple html file
+2. the command line version can do done using the development tool from the brower itself.
+3. user plunker. [https://plnkr.co/](https://plnkr.co/)
+
+
+Lets discuss these methods one by one
+
+1. In any editor, create the following html tags and put your javascript code inside the <script> tag and save this file in .html format. Open this file from the brower and you will see the result.
+
+
+
+```html
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <script alter"Hello krishna. Lets write a simple javascript"</script>
+  </head>
+
+  <body>
+    <h1>Hello Plunker!</h1>
+  </body>
+
+</html>
+```
