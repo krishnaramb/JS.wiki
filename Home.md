@@ -62,12 +62,14 @@ Lets discuss these methods one by one
 
 
 ```html
+
 <!DOCTYPE html>
 <html>
 
   <head>
-    <link rel="stylesheet" href="style.css">
-    <script alter"Hello krishna. Lets write a simple javascript"</script>
+    <script
+        alert("Hello krishna. Lets write a simple javascript");
+    </script>
   </head>
 
   <body>
@@ -75,4 +77,5 @@ Lets discuss these methods one by one
   </body>
 
 </html>
+
 ```
