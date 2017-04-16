@@ -17,3 +17,33 @@ Another way of creating output that you can see is to run an `alert(..)` stateme
 ```javascript
 alert( b );
 ```
+
+## Input
+
+The most common way that happens is for the HTML page to show form elements (like text boxes) to a user that they can type into, and then using JS to read those values into your program's variables.
+
+But there's an easier way to get input for simple learning and demonstration purposes such as what you'll be doing throughout this book. Use the prompt(..) function:
+
+```javascript
+age = prompt( "Please tell me your age:" );
+
+console.log( age );
+```
+
+These different representations for values are called types in programming terminology. JavaScript has built-in types for each of these so called primitive values:
+
+When you need to do math, you want a number.
+When you need to print a value on the screen, you need a string (one or more characters, words, sentences).
+When you need to make a decision in your program, you need a boolean (true or false).
+
+
+## comments
+```javascript
+// This is a single-line comment
+
+/* But this is
+       a multiline
+             comment.
+                      */
+
+```
